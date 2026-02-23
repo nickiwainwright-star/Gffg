@@ -4,70 +4,103 @@
 */
 
 "game.menu.force_close" = "강제 종료";
-"game.menu.confirm.force_close" = "강제 종료를 하시겠습니까?";
+"game.menu.confirm.force_close" = "강제로 종료하시겠습니까?";
 "game.menu.log_output" = "로그 확인";
 "game.menu.custom_controls" = "사용자 지정 조작";
 
+"game.note.airplay" = "AirPlay로 Minecraft 화면을 미러링하는 중입니다";
+
+"game.title.exit_code" = "Minecraft가 종료되었습니다. (코드 %d)";
+
 // The play button
 "Play" = "시작하기";
+"Details" = "상세";
 
 // Version categories
 "Installed" = "설치됨";
-"Snapshot" = "스냅숏";
-"Old-beta" = "Old-beta";
-"Old-alpha" = "Old-alpha";
+"Snapshot" = "스냅샷";
+"Releases" = "릴리즈";
+"Unstable" = "불안정";
+"Old-beta" = "구 베타";
+"Old-alpha" = "구 알파";
 
 // Custom controls
 "Copy" = "복사";
 "Edit" = "수정";
-"Move" = "움직이다";
+"Move" = "이동";
 "Remove" = "제거";
-
+"Resize" = "크기 조절";
+// Visibility
+"Always" = "항상";
+"In game" = "인게임";
+"In menu" = "메뉴";
 "custom_controls.button_edit.name" = "이름";
 "custom_controls.button_edit.size" = "크기";
 "custom_controls.button_edit.mapping" = "매핑";
 "custom_controls.button_edit.orientation" = "방향";
 "custom_controls.button_edit.toggleable" = "토글";
-"custom_controls.button_edit.swipeable" = "끌어당기기";
+"custom_controls.button_edit.swipeable" = "스와이프";
 "custom_controls.button_edit.bg_color" = "배경 색상";
 "custom_controls.button_edit.stroke_color" = "강조 색";
+"custom_controls.button_edit.corner_radius" = "모서리 반지름 (%)";
+"custom_controls.button_edit.opacity" = "불투명도 (%)";
 
 "custom_controls.button_menu.add_subbutton" = "부속 버튼 추가";
+"custom_controls.control_menu.discard_changes" = "변경 사항 취소";
 "custom_controls.control_menu.exit" = "나가기";
 "custom_controls.control_menu.save" = "저장";
-"custom_controls.control_menu.save.error.write" = "파일 저장중 오류 발생";
+"custom_controls.control_menu.save.error.json" = "JSON 오류";
+"custom_controls.control_menu.save.error.write" = "파일 저장 중 오류 발생";
 "custom_controls.control_menu.load" = "불러오기";
 "custom_controls.control_menu.make_default" = "기본값으로 설정";
 "custom_controls.control_menu.safe_area" = "안전한 공간";
 "custom_controls.control_menu.add_button" = "버튼 추가";
+"custom_controls.control_menu.add_joystick" = "조이스틱 추가";
+
+"launcher.mcl.downloading_file" = "%@ 다운로드 중";
 
 "launcher.menu.custom_controls" = "사용자 지정 조작";
-"launcher.menu.install_jar" = ".jar 설치";
+"launcher.menu.execute_jar" = ".jar 파일 실행";
 
-"launcher.wait_jit.title" = "JIT를 기다리고 있습니다";
+"launcher.wait_jit.title" = "JIT 대기 중";
+"launcher.wait_jit.message" = "Amethyst는 최고의 성능을 내기 위해 JIT 컴파일 기술을 활용합니다.";
+"launcher.wait_jit_trollstore.message" = "여전히 이 메시지가 표시된다면, TrollStore에서 URL Scheme를 활성화해주세요.";
 
 "login.alert.field.username" = "사용자명";
 
 "login.jit.checking" = "JIT를 확인하고 있습니다";
 "login.jit.enabled" = "JIT가 활성화 되었습니다";
+"login.jit.fail" = "JIT를 활성화할 수 없습니다.";
+"login.jit.fail.title" = "이 기기에서 JIT를 활성화할 수 없습니다.";
+"login.jit.fail.description" = "이 기기에서 자동으로 JIT를 활성화하는 데에 사용할 수 있는 통합이 없어, 수동으로 활성화해야 합니다. latestlog.txt에 오류가 기록되었습니다.";
+"login.jit.fail.description_unsupported" = "지원하지 않는 설치 방식이 확인되었습니다. 올바른 방법으로 다시 설치해 주세요.";
 
 // Login buttons
 "login.menu.sendlogs" = "로그 보내기";
 "login.option.add" = "계정 추가";
 "login.option.select" = "계정 선택";
+"login.option.demo" = "데모 계정";
 "login.option.microsoft" = "Microsoft 계정";
 "login.option.local" = "로컬 계정";
 
-"login.warn.title.demomode" = "당신의 계정은 데모 버전입니다";
+"login.warn.title.legacy_device" = "Amethyst의 다음 버전은 이 기기와 호환되지 않습니다.";
+"login.warn.title.limited_ram" = "이 기기에서 사용할 수 있는 메모리가 한정적입니다.";
+"login.warn.message.limited_ram" = "시스템과 게임의 불안정성과 성능 문제를 방지하기 위해 자동으로 RAM이 할당되도록 설정하는 것을 추천합니다.";
+"login.warn.title.ios19_jitdead" = "Amethyst는 iOS 26 및 이후 버전에서는 사용할 수 없습니다.";
+"login.warn.message.ios19_jitdead" = "iOS의 JIT 활성화 제한 문제로 인해 Amethyst가 현재 버전에서는 작동하지 않습니다. 이 문제를 해결할 새로운 방법을 연구하고 있습니다.\n\n'확인'을 누르면 앱이 종료됩니다.";
+
+"login.warn.title.demomode" = "이 계정은 데모 버전 전용입니다";
 
 "News" = "소식";
 "Settings" = "설정";
+"preference.section.footer.video" = "자동 렌더러는 마인크래프트 버전에 따라 최적의 옵션을 자동으로 선택합니다. 해상도를 낮추면 GPU 부하가 줄어들어 성능이 향상됩니다.";
 "preference.section.control" = "사용자 지정 조작";
+"preference.section.debug" = "UI 디버깅 설정";
 //"preference.section.footer.control" = "";
 "preference.section.java" = "Java 기능";
 
 "preference.title.game_directory" = "게임 디렉토리";
-"preference.title.cosmetica" = "코스메티카 망토";
+"preference.title.cosmetica" = "Cosmetica 망토";
 "preference.title.appicon" = "앱 아이콘 설정";
 
 "preference.title.reset_warnings" = "모든 경고 초기화";
@@ -76,11 +109,93 @@
 "preference.title.reset_settings" = "모든 설정 초기화";
 
 "preference.title.renderer" = "렌더러";
-"preference.title.virtmouse_enable" = "가상 마우스";
 
-"preference.title.java_home" = "마인크래프트 버전 < 1.17 부터 자바 17을 사용하세요";
-"preference.title.java_args" = "JVM 시작 스크립트";
+"preference.title.renderer.release.auto" = "자동";
+"preference.title.renderer.release.gl4es" = "Holy GL4ES";
+"preference.title.renderer.release.angle" = "ANGLE";
+"preference.title.renderer.release.mg" = "MobileGlues";
+"preference.title.renderer.release.zink" = "Zink";
+
+"preference.title.renderer.debug.auto" = "자동: GL4ES 또는 ANGLE";
+"preference.title.renderer.debug.gl4es" = "Holy GL4ES - OpenGL 2.1 구현";
+"preference.title.renderer.debug.angle" = "ANGLE (1.17 이상) - OpenGL 3.2 (Core Profile, 제한됨) 구현";
+"preference.title.renderer.debug.mg" = "MobileGlues (1.17 이상) - OpenGL 4.0 구현, 실험적";
+"preference.title.renderer.debug.zink" = "Zink (Mesa 21.0) - OpenGL 4.1 구현";
+
+"preference.detail.renderer" = "사용할 OpenGL 렌더링 엔진을 변경합니다. Zink는 iOS 16 및 이후 버전에서 문제 진단을 위해 일시적으로 비활성화되었습니다.";
+
+"preference.title.resolution" = "해상도 (%)";
+"preference.title.max_framerate" = "최대 FPS";
+"preference.detail.max_framerate" = "ProMotion 디스플레이에서 게임이 60FPS가 넘지 않도록 제한할 수 있습니다.";
+
+"preference.title.performance_hud" = "성능 HUD 표시";
+"preference.detail.performance_hud" = "가능한 경우, 성능 모니터링 오버레이를 표시합니다.";
+
+"preference.title.fullscreen_airplay" = "전체 화면 AirPlay";
+"preference.title.allow_microphone" = "마이크 입력 허용";
+"preference.title.default_gamepad_ctrl" = "컨트롤러 구성";
+"preference.title.hardware_hide" = "컨트롤러 하드웨어 연결 시 화면 컨트롤 숨김";
+"preference.title.gesture_mouse" = "마우스 제스처";
+"preference.title.virtmouse_enable" = "가상 마우스";
+"preference.manage_runtime.header.default" = "선호 Java 버전";
+"preference.manage_runtime.default.1165" = "1.16.5 이하";
+"preference.manage_runtime.default.117" = "1.17 이상";
+
+"preference.title.java_args" = "JVM 실행 인수";
 "preference.title.auto_ram" = "자동 RAM 할당";
 "preference.detail.auto_ram" = "자동 RAM 할당 활성화하기";
-"preference.detail.allocated_memory" = "Minecraft 메모리 할당 조절";
+"preference.title.allocated_memory" = "메모리 할당 (MB)";
+"preference.detail.allocated_memory" = "Minecraft에 할당될 메모리 크기를 조절합니다";
+"preference.warn.allocated_memory" = "운영 체제의 제약으로 인해, 현재 또는 그 이상의 값에서는 동작이 불안정해질 수 있습니다. 주의해주세요.";
+
+"preference.profile.title.name" = "이름";
+"preference.profile.title.loader_type" = "로더 종류";
+"preference.profile.title.loader_version" = "로더 버전";
+"preference.profile.title.version" = "버전";
+"preference.profile.title.version_type" = "버전 유형";
+"preference.profile.title.default_touch_control" = "터치 컨트롤";
+"preference.profile.title.default_gamepad_control" = "게임패드 컨트롤";
+"profile.section.instance" = "게임 인스턴스 설정";
+"profile.title.install_fabric_quilt" = "Fabric/Quilt 설치";
+
+"controller_configurator.title.current" = "게임패드 구성 파일";
+"controller_configurator.title.type.xbox" = "Xbox";
+"controller_configurator.title.type.playstation" = "PlayStation";
+
+"controller_configurator.xbox.title.bumper_left" = "좌측 범퍼";
+"controller_configurator.xbox.title.bumper_right" = "우측 범퍼";
+"controller_configurator.xbox.title.trigger_left" = "좌측 트리거";
+"controller_configurator.xbox.title.trigger_right" = "우측 트리거";
+"controller_configurator.xbox.title.named_back" = "가이드";
+"controller_configurator.xbox.title.named_a" = "A";
+"controller_configurator.xbox.title.named_b" = "B";
+"controller_configurator.xbox.title.named_x" = "X";
+"controller_configurator.xbox.title.named_y" = "Y";
+"controller_configurator.xbox.title.dpad_up" = "위";
+"controller_configurator.xbox.title.dpad_down" = "아래";
+"controller_configurator.xbox.title.dpad_left" = "왼쪽";
+"controller_configurator.xbox.title.dpad_right" = "오른쪽";
+"controller_configurator.xbox.title.thumb_left" = "좌측 조이스틱 클릭";
+"controller_configurator.xbox.title.thumb_right" = "우측 조이스틱 클릭";
+
+"controller_configurator.playstation.title.bumper_left" = "L1";
+"controller_configurator.playstation.title.bumper_right" = "R1";
+"controller_configurator.playstation.title.trigger_left" = "L2";
+"controller_configurator.playstation.title.trigger_right" = "R2";
 "controller_configurator.playstation.title.named_back" = "선택";
+"controller_configurator.playstation.title.named_a" = "십자가";
+"controller_configurator.playstation.title.named_b" = "원형";
+"controller_configurator.playstation.title.named_x" = "사각형";
+"controller_configurator.playstation.title.named_y" = "삼각형";
+"controller_configurator.playstation.title.dpad_up" = "위";
+"controller_configurator.playstation.title.dpad_down" = "아래";
+"controller_configurator.playstation.title.dpad_left" = "왼쪽";
+"controller_configurator.playstation.title.dpad_right" = "오른쪽";
+"controller_configurator.playstation.title.thumb_left" = "L3";
+"controller_configurator.playstation.title.thumb_right" = "R3";
+
+"controller_configurator.section.config_files" = "현재 구성 파일";
+"controller_configurator.section.game_mappings" = "게임 매핑";
+"controller_configurator.section.menu_mappings" = "메뉴 매핑";
+"controller_configurator.section.controller_style" = "컨트롤러 종류";
+"controller_configurator.section.footer.controller_style" = "이 설정 화면에 표시되는 컨트롤러 버튼 이름을 변경합니다.";
